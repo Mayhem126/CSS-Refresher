@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+      .box {
+        height: 80px;
+        width: 120px;
+        padding: 0.5em;
+        margin:5px 5px;
+        border: solid black 2px;
+        background-color: gainsboro;
+      }
+      .static-box {
+        background-color: rgb(145, 197, 218);        
+        position: static;
+      }
+      .relative-box {
+        background-color: rgb(92, 228, 115);
+        position: relative;
+        top: 20px;
+        left: 20px;
+      }
+      .container {
+        background-color:rgb(243, 247, 191);
+        border: solid black 2px;
+        position: relative;
+        min-height: 200px;
+      }
+      .absolute-box {
+        background-color: coral;
+        left: 150px;
+        top: 5px;
+        position: absolute;
+      }
+      .fixed-box {
+        background-color:rgb(252, 170, 170);
+        position: fixed;
+        bottom: 10px;
+      }
+      .sticky-box {
+        background-color: chartreuse;
+        position: sticky;
+        top: 55vh;
+      }
+      .spacer {
+        background-color: lightgray;
+        height: 8000px;
+      }
+
+    </style>
+    <title>Document</title>
+  </head>
+  <body>
+    <h2>CSS Positioning Practice</h2>
+
+    <!-- Static Positioning -->
+    <div class="box static-box">Static Box</div>
+
+    <!-- Relative Positioning -->
+    <div class="box relative-box">Relative Box (Move me!)</div>
+
+    <!-- Absolute Positioning -->
+    <div class="container">
+      <div class="box absolute-box">Absolute Box</div>
+      <div class="box">Another Box inside Container</div>
+    </div>
+
+    <!-- Fixed Positioning -->
+    <div class="box fixed-box">Fixed Box (I stay put!)</div>
+
+    <!-- Sticky Positioning -->
+    <div class="box sticky-box">Sticky Box (Scroll down!)</div>
+
+    <div class="spacer"></div>
+
+    <p>Scroll to see how the sticky box behaves!</p>
+  </body>
+</html>

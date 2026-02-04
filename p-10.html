@@ -1,0 +1,59 @@
+
+</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container {
+            display: flex;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            gap: 20px;
+        }
+        .card {
+            background-color: lightgray;
+            padding: 20px;
+            flex-grow: 1;
+            border-radius: 10px;
+            color: white;
+            min-width: 150px;
+            box-shadow: 0 4px 8px rgba(rgba(0, 0, 0, 0.288), green, blue, alpha);
+        }
+        .featured {
+            flex-grow: 2;
+            background-color: teal;
+        }
+        .card h2 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .card p {
+            margin: 10px 0 0;
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+        <h2>Basic</h2>
+        <p>$10 / month</p>
+        </div>
+        <div class="card featured">
+        <h2>Pro</h2>
+        <p>$20 / month</p>
+        </div>
+        <div class="card">
+        <h2>Premium</h2>
+        <p>$30 / month</p>
+        </div>
+    </div>
+</body>
+</html>

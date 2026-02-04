@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Absolute Positioning</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .inline-element {
+        border: solid black 2px;
+        padding: 0.2em;
+        background-color:lightblue;
+    }
+    .block-element {
+        background-color: greenyellow;
+        padding: 1em;
+        border: solid black 1px;
+    }
+    .inline-block-element {
+        display: inline-block;
+        background-color: coral;
+        border: solid black 1px;
+        max-width: 150px;
+        height: 8em;
+        padding: 1em;
+        margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Inline, Block, and Inline-Block Practice</h2>
+
+  <p>This is a paragraph with a <span class="inline-element">span element</span> that behaves like an inline element. Another <span class="inline-element">span element</span> follows in the same line.</p>
+  
+  <div class="block-element">
+    This is a block element. It takes up the full width of the page and pushes content down.
+  </div>
+  
+  <p>Here's another paragraph for reference. The block element above should have pushed it down.</p>
+  
+  <section class="inline-block-element">
+    This is the first inline-block element. It sits in a line but behaves like a block.
+  </section>
+  
+  <section class="inline-block-element">
+    This is the second inline-block element. It also sits in line and has a fixed size.
+  </section>
+
+  </body>
+</html>

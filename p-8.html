@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Absolute Positioning</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .float-left {
+        background-color: rgb(158, 189, 236);
+        padding: 2px;
+        border: solid black 2px;
+        float:left;
+        min-height: 150px; 
+        margin: 10px;
+    }
+    .clear-both {
+        clear: both;
+    }
+    .float-right {
+        background-color: lightgreen;
+        padding: 2px;
+        border: solid black 2px;
+        float:right;
+        min-height: 150px; 
+    }
+    .overflow-hidden {
+        background-color: coral;
+        border: solid black 2px;
+        overflow: hidden;
+        max-width: 250px;
+        height: 80px;
+    }
+    .overflow-scroll {
+        background-color: rgb(161, 192, 219);
+        border: solid black 2px;
+        overflow-y: auto;
+        max-width: 250px;
+        height: 80px;
+        margin: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h2>Float, Clear, and Overflow Practice - Solution</h2>
+
+	<!-- Float example -->
+	<div class="float-left">I'm floated left!</div>
+	<div class="float-right">I'm floated right!</div>
+	<p>This paragraph wraps around the floated elements. Try adding more content here to see how it behaves with floated elements. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla facilisi.</p>
+	
+	<!-- Clear example -->
+	<div class="clear-both"></div>
+	<p>We cleared the floats, so this paragraph starts below the floated elements and doesn’t wrap around them.</p>
+	
+	<!-- Overflow example -->
+	<div class="overflow-hidden">Overflow Hidden: This text is too long and will be clipped. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam vehicula. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+	<div class="overflow-scroll">Overflow Scroll: This text is too long, but a scrollbar will allow you to see all the content. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam vehicula. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
+
+</body>
+</html>
