@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Animation</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .container {
+        border: solid black 2px;
+        height: 60vh;
+        width: 40vw;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+    }
+    .ball {
+        border: solid black 1px;
+        border-radius: 50%;
+        height: 30px;
+        width: 30px;
+        animation-name: colorChange, changePosition;
+        animation-duration: 1.5s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+    }
+    .ball:hover {
+        animation-play-state: paused;
+    }
+    .container:hover {
+        cursor: crosshair;
+    }
+    @keyframes colorChange {
+        0% {
+            background-color: orange;
+        }
+        50% {
+            background-color: olivedrab;
+        }
+        100% {
+            background-color:darkseagreen
+        }
+    }
+    @keyframes changePosition {
+        from {
+            transform: translateY(0);
+        }
+        to {
+            transform: translateY(-45vh);
+        }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="ball"></div>
+  </div>
+  
+</body>
+</html>
